@@ -1,0 +1,20 @@
+Product Name,Product ID,Product Price,Tax Rate
+Apple,101,15,5
+Ball,102,10,10
+Bat,103,65,12
+Moisturizer,104,25,10
+Orange,105,10,5
+Chair,106,85,18
+Car,107,1200,18
+Vitamins,108,27,12
+Laptop,109,300,14
+Bottle,110,4,0
+Titanic,101,200,18,236.0
+Lounge Chair,102,500,22,610.0
+Bat,103,25,12,28.0
+BALL,106,5,5,5.25
+101,101,101,5,106.05
+205,101,25,26,31.5
+Bat,101,25,5,26.25
+Ball,101,20,5,21.0
+Netflix,54,250,18,295.0
